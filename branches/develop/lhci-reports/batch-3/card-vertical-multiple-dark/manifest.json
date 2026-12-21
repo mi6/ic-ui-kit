@@ -2,8 +2,8 @@
   {
     "url": "http://localhost:3001/#/card-vertical-multiple?theme=dark",
     "isRepresentativeRun": true,
-    "htmlPath": "/home/runner/work/ic-ui-kit/ic-ui-kit/packages/react/lhci-reports/card-vertical-multiple-dark/localhost--2026_12_20_02_20_49.report.html",
-    "jsonPath": "/home/runner/work/ic-ui-kit/ic-ui-kit/packages/react/lhci-reports/card-vertical-multiple-dark/localhost--2026_12_20_02_20_49.report.json",
+    "htmlPath": "/home/runner/work/ic-ui-kit/ic-ui-kit/packages/react/lhci-reports/card-vertical-multiple-dark/localhost--2026_12_21_02_22_28.report.html",
+    "jsonPath": "/home/runner/work/ic-ui-kit/ic-ui-kit/packages/react/lhci-reports/card-vertical-multiple-dark/localhost--2026_12_21_02_22_28.report.json",
     "summary": {
       "performance": 1,
       "accessibility": 1,
