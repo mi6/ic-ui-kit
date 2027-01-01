@@ -2,8 +2,8 @@
   {
     "url": "http://localhost:3001/#/radio-multiple?theme=dark",
     "isRepresentativeRun": true,
-    "htmlPath": "/home/runner/work/ic-ui-kit/ic-ui-kit/packages/react/lhci-reports/radio-multiple-dark/localhost--2026_12_31_02_16_31.report.html",
-    "jsonPath": "/home/runner/work/ic-ui-kit/ic-ui-kit/packages/react/lhci-reports/radio-multiple-dark/localhost--2026_12_31_02_16_31.report.json",
+    "htmlPath": "/home/runner/work/ic-ui-kit/ic-ui-kit/packages/react/lhci-reports/radio-multiple-dark/localhost--2027_01_01_02_14_59.report.html",
+    "jsonPath": "/home/runner/work/ic-ui-kit/ic-ui-kit/packages/react/lhci-reports/radio-multiple-dark/localhost--2027_01_01_02_14_59.report.json",
     "summary": {
       "performance": 1,
       "accessibility": 1,
